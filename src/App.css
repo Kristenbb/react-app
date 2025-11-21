@@ -1,0 +1,7 @@
+header {
+  background-color: rgb(179, 142, 212);
+  color: black;
+  /**top/bottom left/right**/
+  /**top right bottom left**/
+  padding: 50px 50px;
+}

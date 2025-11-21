@@ -1,0 +1,21 @@
+.card {
+  background-color: aliceblue;
+  width: 250px;
+  color: black;
+  transition: all 0.2s ease-in-out;
+  margin-bottom: 15px;
+}
+
+.card:hover {
+  transform: scale(0.95);
+  box-shadow: 3px 3px 8px rgba(240, 114, 110, 0.685);
+}
+
+.card img {
+  width: 100%;
+}
+
+.card p {
+  /*top right bottom right*/
+  padding: 0px 10px 30px 10px;
+}

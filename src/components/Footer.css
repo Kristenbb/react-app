@@ -1,0 +1,13 @@
+footer {
+  background-color: rgb(179, 142, 212);
+  color: black;
+  /**top/bottom left/right**/
+  /**top right bottom left**/
+  padding: 60px 50px;
+  margin-top: 50px;
+}
+
+footer p {
+  font-size: 30px;
+  font-weight: bolder;
+}
